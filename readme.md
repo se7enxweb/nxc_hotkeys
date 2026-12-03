@@ -13,3 +13,5 @@ This extension provides keybord shortcuts for:
 Tutorials
 ---------
 - http://projects.ez.no/nxc_hotkeys
+
+**Official status:** Officially Approved for Exponential 6.
